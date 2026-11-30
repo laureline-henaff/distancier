@@ -176,15 +176,10 @@ namespace distancier
         static void calculDistances()
         {
             int lig, col;
-            double latitude1, longitude1, latitude2, longitude2;
             for (lig = 0; lig <= NBR_VILLES - 1; lig++)
             {
-                latitude1 = lesLatitudes[lig];
-                longitude1 = lesLongitudes[lig];
                 for (col = 0; col <= NBR_VILLES - 1; col++)
                 {
-                    latitude2 = lesLatitudes[col];
-                    longitude2 = lesLongitudes[col];
                     lesDistances[lig, col] = getDistanceBetween(lesLatitudes[lig], lesLongitudes[lig], lesLatitudes[col], lesLongitudes[col]);
                 }
             }
