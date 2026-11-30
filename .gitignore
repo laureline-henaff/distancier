@@ -6,3 +6,8 @@
 !**/[Bb]in/Debug/
 **/[Bb]in/Debug/*
 !**/[Bb]in/Debug/villes.txt
+
+# Réglages propres à chaque poste dans Visual Studio
+*.suo
+*.user
+.vs/
