@@ -34,6 +34,8 @@ distancier/
 └── distancier/
     ├── distancier.csproj      Projet C# (namespace et exécutable : distancier)
     ├── Form1.cs               Logique : lecture, calcul et affichage
+    ├── Form1.designer.cs      Interface : les 3 panneaux (panelHaut, panelGauche, panelCentral)
+    ├── Properties/            AssemblyInfo, ressources et paramètres du projet
     ├── Program.cs             Point d'entrée de l'application
     ├── drapeauFrance.ico      Icône de l'application
     └── bin/Debug/villes.txt   Données des villes
@@ -42,8 +44,6 @@ distancier/
 ## Lancer le projet
 
 Ouvrir `distancier/distancier.sln` dans Visual Studio, puis compiler et exécuter (F5). L'exécutable produit est `distancier.exe`.
-
-> **Remarque :** les fichiers `Form1.designer.cs` et `Properties/` référencés par `distancier.csproj` ne sont pas présents dans le dépôt. Il faut les ajouter pour pouvoir compiler la solution.
 
 ## Auteur
 
