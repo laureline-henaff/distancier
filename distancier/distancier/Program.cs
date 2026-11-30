@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace Projet1
+namespace distancier
 {
     static class Program
     {

@@ -7,8 +7,8 @@
     <ProjectGuid>{4C64B589-F187-4E41-916C-FB48697F3263}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>Projet1</RootNamespace>
-    <AssemblyName>Projet1</AssemblyName>
+    <RootNamespace>distancier</RootNamespace>
+    <AssemblyName>distancier</AssemblyName>
     <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
   </PropertyGroup>

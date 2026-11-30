@@ -24,14 +24,15 @@ Bordeaux
 -0,580215
 ```
 
-Le fichier doit se trouver dans le répertoire d'exécution, à côté de l'exécutable (`Solution9/Projet1/bin/Debug/`). Le nombre de villes est fixé par la constante `NBR_VILLES` (10) dans `Form1.cs`.
+Le fichier doit se trouver dans le répertoire d'exécution, à côté de l'exécutable (`distancier/distancier/bin/Debug/`). Le nombre de villes est fixé par la constante `NBR_VILLES` (10) dans `Form1.cs`.
 
 ## Structure du dépôt
 
 ```
-Solution9/
-├── Solution9.sln              Solution Visual Studio 2013
-└── Projet1/
+distancier/
+├── distancier.sln             Solution Visual Studio 2013
+└── distancier/
+    ├── distancier.csproj      Projet C# (namespace et exécutable : distancier)
     ├── Form1.cs               Logique : lecture, calcul et affichage
     ├── Program.cs             Point d'entrée de l'application
     ├── drapeauFrance.ico      Icône de l'application
@@ -40,9 +41,9 @@ Solution9/
 
 ## Lancer le projet
 
-Ouvrir `Solution9/Solution9.sln` dans Visual Studio, puis compiler et exécuter (F5).
+Ouvrir `distancier/distancier.sln` dans Visual Studio, puis compiler et exécuter (F5). L'exécutable produit est `distancier.exe`.
 
-> **Remarque :** les fichiers `Form1.designer.cs` et `Properties/` référencés par `Projet1.csproj` ne sont pas présents dans le dépôt. Il faut les ajouter pour pouvoir compiler la solution.
+> **Remarque :** les fichiers `Form1.designer.cs` et `Properties/` référencés par `distancier.csproj` ne sont pas présents dans le dépôt. Il faut les ajouter pour pouvoir compiler la solution.
 
 ## Auteur
 
