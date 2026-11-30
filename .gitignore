@@ -1,0 +1,8 @@
+# Dossiers générés par la compilation (Visual Studio / MSBuild)
+**/[Bb]in/*
+[Oo]bj/
+
+# villes.txt est lu par l'application depuis bin/Debug : on le garde versionné
+!**/[Bb]in/Debug/
+**/[Bb]in/Debug/*
+!**/[Bb]in/Debug/villes.txt
