@@ -6,7 +6,7 @@ using System.Drawing;
 using System.Windows.Forms;
 using System.IO;          // pour accéder aux classes de gestion des fichiers (IO = Input Output)
 
-namespace Projet1
+namespace distancier
 {
     public partial class Form1 : Form
     {
