@@ -5,6 +5,7 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 using System.IO;          // pour accéder aux classes de gestion des fichiers (IO = Input Output)
+using System.Globalization; // pour lire les nombres au format français (virgule décimale)
 
 namespace distancier
 {
@@ -47,6 +48,8 @@ namespace distancier
             String ligneLue;                    // contient une ligne lue dans le fichier
             int position = 0;                   // position d'une case du tableau
             String msg;
+            // format des nombres du fichier (virgule décimale), quels que soient les réglages régionaux de la machine
+            CultureInfo formatFrancais = CultureInfo.GetCultureInfo("fr-FR");
 
             // tester si le fichier existe :
             if (File.Exists(nomFic) == false)
@@ -66,11 +69,11 @@ namespace distancier
 
                     // lit la latitude et la range dans le tableau correspondant
                     ligneLue = flux.ReadLine();
-                    lesLatitudes[position] = Convert.ToDouble(ligneLue.Trim());
+                    lesLatitudes[position] = Convert.ToDouble(ligneLue.Trim(), formatFrancais);
 
                     // lit la longitude et la range dans le tableau correspondant
                     ligneLue = flux.ReadLine();
-                    lesLongitudes[position] = Convert.ToDouble(ligneLue.Trim());
+                    lesLongitudes[position] = Convert.ToDouble(ligneLue.Trim(), formatFrancais);
 
                     // incrémente la position de la prochaine case à remplir
                     position++;

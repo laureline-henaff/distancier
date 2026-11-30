@@ -2,6 +2,10 @@
 
 Application Windows Forms (C# / .NET Framework 4.5) qui affiche le **distancier** de grandes villes françaises : un tableau à deux dimensions donnant la distance à vol d'oiseau, en kilomètres, entre chaque paire de villes.
 
+![Capture d'écran de distancier : la grille des distances entre les 10 villes](docs/capture.png)
+
+*Capture réalisée sous Linux avec Mono : sous Windows, la police et les dimensions de la fenêtre peuvent légèrement différer.*
+
 ## Fonctionnement
 
 1. **Lecture des données** : au chargement du formulaire, le programme lit le fichier `villes.txt` et remplit trois tableaux : les noms des villes, leurs latitudes et leurs longitudes.
