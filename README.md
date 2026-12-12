@@ -47,7 +47,19 @@ distancier/
 
 ## Lancer le projet
 
-Ouvrir `distancier/distancier.sln` dans Visual Studio, puis compiler et exécuter (F5). L'exécutable produit est `distancier.exe`.
+Pour compiler sur Windows avec les outils de Visual Studio 2022, ouvrir l'invite de commandes développeur et lancer cette commande depuis la racine du dépôt.
+
+```powershell
+msbuild distancier/distancier.sln -restore -p:Configuration=Debug
+```
+
+Lancer ensuite `distancier/distancier/bin/Debug/distancier.exe` depuis son dossier, qui contient `villes.txt`. Avec une version de Visual Studio qui prend en charge les projets .NET Framework 4.5, il est aussi possible d'ouvrir la solution et de lancer le projet avec F5.
+
+## Mises à jour des dépendances
+
+Dependabot vérifie chaque semaine le projet NuGet et les actions GitHub utilisées par la CI. Le seul package NuGet actuel fournit les assemblys de référence utilisés à la compilation. Chaque PR vers `main` lance une restauration NuGet et une compilation Release sous Windows.
+
+Le projet cible .NET Framework 4.5, dont le support Microsoft a pris fin en janvier 2016. Toute migration du framework cible doit faire l'objet d'une PR dédiée avec validation de l'application sous Windows. [Cycle de vie de .NET Framework](https://learn.microsoft.com/fr-fr/lifecycle/products/microsoft-net-framework).
 
 ## Auteur
 
