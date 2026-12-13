@@ -1,0 +1,36 @@
+name: Mises à jour NuGet et GitHub Actions
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '24 7 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mises-a-jour-dependances
+  cancel-in-progress: false
+
+jobs:
+  renovate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Vérifier les mises à jour et ouvrir les PR
+        # Sans RENOVATE_TOKEN, l'exécution simule les mises à jour.
+        uses: renovatebot/github-action@ebcbb513d07ead4d9c0c2139064301db05e84a3e # v46.3.15
+        with:
+          token: ${{ secrets.RENOVATE_TOKEN || github.token }}
+        env:
+          RENOVATE_CONFIG: >-
+            {
+              "repositories": ["${{ github.repository }}"],
+              "enabledManagers": ["nuget", "github-actions"],
+              "onboarding": false,
+              "requireConfig": "ignored",
+              "dependencyDashboard": false,
+              "automerge": false
+              ${{ secrets.RENOVATE_TOKEN == '' && ', "dryRun": "full"' || '' }}
+            }
