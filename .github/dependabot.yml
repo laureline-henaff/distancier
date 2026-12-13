@@ -1,4 +1,4 @@
-name: Mises à jour NuGet et GitHub Actions
+# Mises à jour NuGet et GitHub Actions
 version: 2
 updates:
   - package-ecosystem: nuget
